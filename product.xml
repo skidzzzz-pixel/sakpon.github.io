@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE products [
+  <!ELEMENT products (product+)>
+  <!ELEMENT product (id, name, detail, price, quantity)>
+  <!ELEMENT id (#PCDATA)>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT detail (#PCDATA)>
+  <!ELEMENT price (#PCDATA)>
+  <!ELEMENT quantity (#PCDATA)>
+]>
+<products>
+  <product>
+    <id>P001</id>
+    <name>ปากกาเจล</name>
+    <detail>ปากกาเจลหมึกดำ เขียนลื่นแห้งไว</detail>
+    <price>15</price>
+    <quantity>100</quantity>
+  </product>
+  <product>
+    <id>P002</id>
+    <name>ดินสอกด</name>
+    <detail>ดินสอกด 0.5 มม. พร้อมไส้ดินสอ</detail>
+    <price>25</price>
+    <quantity>50</quantity>
+  </product>
+  <product>
+    <id>P003</id>
+    <name>ยางลบ</name>
+    <detail>ยางลบนุ่ม ไม่ทำลายกระดาษ</detail>
+    <price>10</price>
+    <quantity>80</quantity>
+  </product>
+  <product>
+    <id>P004</id>
+    <name>สมุดจดโน้ต</name>
+    <detail>สมุดจด 80 แผ่น ปกแข็ง</detail>
+    <price>40</price>
+    <quantity>30</quantity>
+  </product>
+  <product>
+    <id>P005</id>
+    <name>กล่องดินสอ</name>
+    <detail>กล่องดินสอลายการ์ตูน กันน้ำ</detail>
+    <price>60</price>
+    <quantity>20</quantity>
+  </product>
+</products>

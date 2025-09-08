@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE orders [
+  <!ELEMENT orders (order+)>
+  <!ELEMENT order (id, customer_id, product_id, quantity, date)>
+  <!ELEMENT id (#PCDATA)>
+  <!ELEMENT customer_id (#PCDATA)>
+  <!ELEMENT product_id (#PCDATA)>
+  <!ELEMENT quantity (#PCDATA)>
+  <!ELEMENT date (#PCDATA)>
+]>
+<orders>
+  <order>
+    <id>O001</id>
+    <customer_id>C001</customer_id>
+    <product_id>P001</product_id>
+    <quantity>3</quantity>
+    <date>2025-06-01</date>
+  </order>
+  <order>
+    <id>O002</id>
+    <customer_id>C002</customer_id>
+    <product_id>P002</product_id>
+    <quantity>1</quantity>
+    <date>2025-06-02</date>
+  </order>
+  <order>
+    <id>O003</id>
+    <customer_id>C003</customer_id>
+    <product_id>P003</product_id>
+    <quantity>2</quantity>
+    <date>2025-06-03</date>
+  </order>
+  <order>
+    <id>O004</id>
+    <customer_id>C004</customer_id>
+    <product_id>P004</product_id>
+    <quantity>5</quantity>
+    <date>2025-06-04</date>
+  </order>
+  <order>
+    <id>O005</id>
+    <customer_id>C005</customer_id>
+    <product_id>P005</product_id>
+    <quantity>1</quantity>
+    <date>2025-06-05</date>
+  </order>
+</orders>

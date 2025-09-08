@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE customers [
+  <!ELEMENT customers (customer+)>
+  <!ELEMENT customer (id, name, address, phone, email)>
+  <!ELEMENT id (#PCDATA)>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT address (#PCDATA)>
+  <!ELEMENT phone (#PCDATA)>
+  <!ELEMENT email (#PCDATA)>
+]>
+<customers>
+  <customer>
+    <id>C001</id>
+    <name>กิตติพงษ์ ศรีทอง</name>
+    <address>123/45 ถนนสุขุมวิท เขตวัฒนา กรุงเทพมหานคร 10110</address>
+    <phone>0812345678</phone>
+    <email>kittipong.st@example.com</email>
+  </customer>
+  <customer>
+    <id>C002</id>
+    <name>สุภาวดี แสงจันทร์</name>
+    <address>56/9 ถนนเจริญกรุง เขตบางรัก กรุงเทพมหานคร 10500</address>
+    <phone>0869876543</phone>
+    <email>supawadee.sc@example.com</email>
+  </customer>
+  <customer>
+    <id>C003</id>
+    <name>ณัฐพล พิมพ์ดี</name>
+    <address>88/12 หมู่ 3 ตำบลหนองบัว อำเภอเมือง จังหวัดนครสวรรค์ 60000</address>
+    <phone>0891234567</phone>
+    <email>natthapon.pd@example.com</email>
+  </customer>
+  <customer>
+    <id>C004</id>
+    <name>พรทิพย์ ชูใจ</name>
+    <address>22/5 ถนนศรีภูมิ ตำบลศรีภูมิ อำเภอเมือง จังหวัดเชียงใหม่ 50200</address>
+    <phone>0824567890</phone>
+    <email>pornthip.cj@example.com</email>
+  </customer>
+  <customer>
+    <id>C005</id>
+    <name>สมชาย รัตนากุล</name>
+    <address>99/7 ถนนบางนา-ตราด เขตบางนา กรุงเทพมหานคร 10260</address>
+    <phone>0851122334</phone>
+    <email>somchai.rn@example.com</email>
+  </customer>
+</customers>

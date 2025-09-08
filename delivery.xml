@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE deliveries [
+  <!ELEMENT deliveries (delivery+)>
+  <!ELEMENT delivery (id, order_id, receiver, address, date)>
+  <!ELEMENT id (#PCDATA)>
+  <!ELEMENT order_id (#PCDATA)>
+  <!ELEMENT receiver (#PCDATA)>
+  <!ELEMENT address (#PCDATA)>
+  <!ELEMENT date (#PCDATA)>
+]>
+<deliveries>
+  <delivery>
+    <id>D001</id>
+    <order_id>O001</order_id>
+    <receiver>กิตติพงษ์ ศรีทอง</receiver>
+    <address>123/45 ถนนสุขุมวิท เขตวัฒนา กรุงเทพมหานคร 10110</address>
+    <date>2025-06-02</date>
+  </delivery>
+  <delivery>
+    <id>D002</id>
+    <order_id>O002</order_id>
+    <receiver>สุภาวดี แสงจันทร์</receiver>
+    <address>56/9 ถนนเจริญกรุง เขตบางรัก กรุงเทพมหานคร 10500</address>
+    <date>2025-06-03</date>
+  </delivery>
+  <delivery>
+    <id>D003</id>
+    <order_id>O003</order_id>
+    <receiver>ณัฐพล พิมพ์ดี</receiver>
+    <address>88/12 หมู่ 3 ตำบลหนองบัว อำเภอเมือง จังหวัดนครสวรรค์ 60000</address>
+    <date>2025-06-04</date>
+  </delivery>
+  <delivery>
+    <id>D004</id>
+    <order_id>O004</order_id>
+    <receiver>พรทิพย์ ชูใจ</receiver>
+    <address>22/5 ถนนศรีภูมิ ตำบลศรีภูมิ อำเภอเมือง จังหวัดเชียงใหม่ 50200</address>
+    <date>2025-06-05</date>
+  </delivery>
+  <delivery>
+    <id>D005</id>
+    <order_id>O005</order_id>
+    <receiver>สมชาย รัตนากุล</receiver>
+    <address>99/7 ถนนบางนา-ตราด เขตบางนา กรุงเทพมหานคร 10260</address>
+    <date>2025-06-06</date>
+  </delivery>
+</deliveries>
